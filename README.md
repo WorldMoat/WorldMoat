@@ -71,9 +71,6 @@ in the field of **Multimodal & Efficient Computing**
 | <img src="https://media.discordapp.net/attachments/968783154024415265/1490350613425553590/EC849CEC9AB8EAB590EC9CA1EB8C80ED9599EAB590_EBA19CEAB3A0.png?ex=69d3bcab&is=69d26b2b&hm=c152a32b6e5d39d3081bb8a3e4dfb2abd360595226582a2ac11c39b568200d2d&=&format=webp&quality=lossless&width=125&height=121" height="25"/> | **SNUE (서울교대) Software Gifted Education Institute** — Graduate |
 | <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Sogang_University_-_logotype_(en).svg" height="25" alt="Sogang University"/> | **Sogang University Presidential Award** |
 | <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Hongik_University.svg" height="25" alt="Hongik University"/> | **Hongik University Presidential Award** |
-| 🏆 | **Ministry of Education Science Invention Competition** — Winner |
-| 🏅 | **National Creative SW Competition** — Runner-up |
-| 🥈 | **District SW Competition** — 2nd Place |
 | ➕ | *and more...* |
 
 </div>
